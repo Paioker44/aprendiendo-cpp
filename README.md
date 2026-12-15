@@ -1,3 +1,3 @@
 # Learning-cpp
 
-Here i will show the proccess im taking to keep moving on programming!!
+Here I will show the process I am taking to keep moving on programming!!
